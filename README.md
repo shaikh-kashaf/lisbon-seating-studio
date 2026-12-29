@@ -1,6 +1,6 @@
 # Lisbon Chair Shop
 
-**[🌐 View Live Demo](https://mohdkashaf380-sudo.github.io/lisbon-seating-studio/)**
+**[🌐 View Live Demo](https://shaikh-kashaf.github.io/lisbon-seating-studio/)**
 
 > **Note:** If Chrome shows a "Dangerous site" warning, this is a frontend practice project and is not a real shopping website. Please don't enter any personal or payment details.
 
